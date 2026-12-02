@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Repetir NFS-e",
+  "version": "2.0",
+  "description": "Grava uma nota preenchida no Emissor Nacional de NFS-e e repete nas próximas. Não oficial. Para na revisão; emitir é sempre manual.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.nfse.gov.br/EmissorNacional/DPS/*"],
+      "js": ["repetir-nfse.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
