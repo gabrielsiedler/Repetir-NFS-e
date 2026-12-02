@@ -1,51 +1,47 @@
 # Repetir NFS-e
 
-Extensão do Chrome para o Emissor Nacional de NFS-e (www.nfse.gov.br). O portal não deixa copiar
-uma nota anterior. Esta extensão grava uma nota preenchida e preenche as próximas iguais, mudando
-só o que você marcar (data, valores).
+Extensão do Chrome para o Emissor Nacional de NFS-e (www.nfse.gov.br).
 
-Não é uma ferramenta oficial. Ela só preenche o formulário e para na tela de revisão: **emitir é
-sempre com você**. Os modelos ficam no seu navegador. Nada é enviado para lugar nenhum.
+O portal não tem a opção de copiar uma nota já emitida, então todo mês é preciso digitar tudo de novo. Com esta extensão, você preenche a nota uma vez, salva como modelo e, nas próximas, só informa o que muda (a data e os valores, por exemplo).
 
-## Instalar
+Esta não é uma ferramenta oficial. A extensão preenche o formulário e para na tela de revisão: quem clica em "Emitir" é sempre você. Os modelos ficam salvos no seu navegador, e nenhum dado é enviado para fora dele.
 
-Ainda não está na Chrome Web Store. Por enquanto, instala-se direto do GitHub:
+## Como instalar
 
-1. Baixe o código: botão verde **Code** → **Download ZIP**, e descompacte numa pasta fixa (se
-   apagar a pasta, a extensão para de funcionar).
-2. No Chrome, abra `chrome://extensions` e ligue o **Modo do desenvolvedor** (canto superior direito).
-3. Clique em **Carregar sem compactação** e escolha a pasta.
+A extensão ainda não está na Chrome Web Store. Por enquanto, a instalação é feita pelo GitHub:
 
-Para atualizar: baixe de novo, substitua os arquivos na mesma pasta e clique em ↻ na extensão,
-em `chrome://extensions`. Os modelos gravados não se perdem.
+1. Nesta página, clique no botão verde **Code** e depois em **Download ZIP**. Descompacte o arquivo em uma pasta que você não vá apagar, porque a extensão roda a partir dela.
+2. No Chrome, acesse `chrome://extensions` e ative o **Modo do desenvolvedor**, no canto superior direito.
+3. Clique em **Carregar sem compactação** e selecione a pasta.
 
-## Usar
+Para atualizar, baixe o ZIP de novo, substitua os arquivos na mesma pasta e clique no botão de recarregar (↻) da extensão em `chrome://extensions`. Seus modelos não são apagados.
 
-**Primeira vez (gravar o modelo):**
-1. No Emissor Nacional, clique em "Nova NFS-e" e preencha a nota normalmente, à mão.
-2. Na tela de revisão aparece o painel **Salvar como modelo**. Dê um nome e marque os campos que
-   mudam de uma nota para outra (data e valores já vêm marcados).
+## Como usar
+
+**Na primeira vez, crie o modelo:**
+
+1. No Emissor Nacional, clique em "Nova NFS-e" e preencha a nota normalmente.
+2. Na tela de revisão, vai aparecer o painel **Salvar como modelo**. Dê um nome ao modelo e marque os campos que mudam de uma nota para outra. A data e os valores já vêm marcados.
 
 **Nas próximas notas:**
-1. "Nova NFS-e" → no painel **Repetir NFS-e**, escolha o modelo.
+
+1. Clique em "Nova NFS-e" e escolha o modelo no painel **Repetir NFS-e**.
 2. Preencha só os campos que mudam e clique em **Preencher**.
-3. A extensão passa por Pessoas, Serviço e Valores e para na revisão. Confira e clique em
-   "Emitir NFS-e".
+3. A extensão preenche as etapas Pessoas, Serviço e Valores e para na tela de revisão. Confira tudo e clique em "Emitir NFS-e".
 
-Os campos de valor funcionam como os do portal: digite só os números, os dois últimos são os
-centavos (`329000` vira `3.290,00`).
+Os campos de valor funcionam igual aos do portal: você digita só os números, e os dois últimos viram os centavos. Por exemplo, `329000` vira `3.290,00`.
 
-**Exportar / Importar** salva os modelos num arquivo `.json` (backup, ou para usar em outro
-computador). Se você limpar os dados do site no navegador, os modelos somem: exporte antes.
+Se algum campo não puder ser preenchido, aparece um aviso em vermelho dizendo qual. Nesse caso, termine aquela etapa manualmente.
 
-Se algum campo não puder ser preenchido, aparece um aviso vermelho dizendo qual. Termine aquela
-etapa à mão.
+## Backup dos modelos
+
+Os botões **Exportar** e **Importar** salvam e carregam os modelos em um arquivo `.json`. Use para fazer backup ou para levar os modelos para outro computador.
+
+Atenção: se você limpar os dados de navegação do site, os modelos são apagados. Exporte antes.
 
 ## Limitações
 
-Testada até agora com tomador no exterior e sem IBS/CBS. Outros casos (tomador no Brasil,
-outros municípios) devem funcionar, já que ela só repete o que foi gravado, mas ainda não foram
-testados. Se algo falhar, abra uma issue.
+Até agora, a extensão foi testada apenas com tomador no exterior e sem IBS/CBS. Outros casos, como tomador no Brasil ou outros municípios, devem funcionar, já que ela só repete o que foi gravado, mas ainda não foram testados. Se encontrar algum problema, abra uma issue.
 
 ## Licença
 
